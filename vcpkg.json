@@ -1,0 +1,15 @@
+{
+  "name": "html2xlsx",
+  "version": "1.0.0",
+  "description": "Advanced HTML to Excel converter with professional dark-themed GUI",
+  "builtin-baseline": "44819aa2a6c10e56065e2b0330e7d6c89d1d2574",
+  "dependencies": [
+    {
+      "name": "qtbase",
+      "features": ["concurrent", "widgets"]
+    },
+    "libxml2",
+    "libxlsxwriter",
+    "icu"
+  ]
+}

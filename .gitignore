@@ -1,0 +1,31 @@
+# Build output
+build/
+out/
+cmake-build-*/
+
+# IDE files
+.vs/
+.vscode/
+*.user
+*.suo
+CMakeSettings.json
+
+# vcpkg
+vcpkg_installed/
+
+# Qt generated
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+
+# Compiled objects
+*.o
+*.obj
+*.exe
+*.dll
+*.lib
+*.pdb
+
+# OS files
+Thumbs.db
+.DS_Store
